@@ -67,3 +67,33 @@ But beware of saying hello with an unknown device id. This will make you receive
   "message_type": "go-away"
 }
 ```
+
+## Role assignment
+
+When the server decides to use you for a role, it will send you the following message:
+
+```json
+{
+  "message_type": "you-are-in",
+  "device_id": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+  "actor_id": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+  "content": {
+    "actor_id": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+    "role": "the-role"
+  }
+}
+```
+
+The already included `actor_id` now must be set with every request being made regarding this role you were chosen for.
+
+## Losing your job
+
+Yeah, sad life, you got fired. Indicated by the following message:
+
+```json
+{
+  "message_type": "fired",
+  "device_id": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+  "actor_id": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+}
+```
