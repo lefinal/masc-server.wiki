@@ -24,7 +24,7 @@ with the following content:
 
 ## Accepting new devices
 
-New devices can be accepted by sending a `welcome-device` with the content:
+New devices can be accepted by sending a `welcome-device` message with the content:
 
 ```json
 {
